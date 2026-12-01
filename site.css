@@ -104,6 +104,8 @@ h1 { font-size: clamp(44px, 7.4vw, 84px); letter-spacing: -0.035em; }
   box-shadow: 0 0 0 1px rgb(var(--ice) / .14), 0 40px 80px -30px rgb(0 0 0 / .7);
 }
 .phone img, .phone video { display: block; border-radius: 45px; width: 100%; height: auto; }
+.phone img.fade-in { opacity: 0; transition: opacity .7s ease; }
+.phone img.fade-in.is-loaded { opacity: 1; }
 
 /* App preview video */
 .preview-device { display: flex; justify-content: center; position: relative; }
