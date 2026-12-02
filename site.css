@@ -222,6 +222,27 @@ details p { padding: 0 0 26px; color: var(--muted); max-width: 640px; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
 
+/* Guide cards (guides index, homepage, related guides) */
+.guide-item {
+  display: flex; flex-direction: column; padding: 26px 26px 24px; border-radius: 22px;
+  background: var(--glass); border: 1px solid var(--glass-line);
+  transition: border-color .2s, transform .2s var(--ease);
+}
+.guide-item:hover { border-color: rgb(var(--ice) / .18); transform: translateY(-2px); }
+.guide-icon {
+  display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 20px;
+  border-radius: 12px; background: rgb(59 157 242 / .14); color: var(--accent-soft);
+}
+.guide-icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.guide-item h2, .guide-item h3 { font-size: 20px; line-height: 1.25; letter-spacing: -0.015em; }
+.guide-item p { margin-top: 10px; color: var(--muted); font-size: 15.5px; }
+.guide-item .guide-meta { margin-top: auto; padding-top: 18px; font-size: 14px; color: var(--faint); }
+.guide-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.home-guides .more { margin-top: 32px; text-align: center; font-weight: 600; }
+.home-guides .more a { color: var(--accent-soft); }
+.home-guides .more a:hover { color: var(--text); }
+@media (max-width: 960px) { .guide-grid { grid-template-columns: 1fr; max-width: 560px; margin-inline: auto; } }
+
 /* Language switcher (footer) */
 .footer .lang { flex-basis: 100%; gap: 18px; padding-top: 18px; border-top: 1px solid var(--glass-line); }
 .footer .lang a[aria-current] { color: var(--text); }
