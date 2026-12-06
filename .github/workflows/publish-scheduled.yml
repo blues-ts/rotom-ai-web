@@ -1,0 +1,32 @@
+name: Publish scheduled guides
+
+on:
+  schedule:
+    - cron: "0 13 * * *" # 13:00 UTC = 8am New York (9am in summer)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: publish-scheduled
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Publish due guides
+        id: pub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          .github/scripts/publish-scheduled.sh
+      - name: Rebuild GitHub Pages
+        if: steps.pub.outputs.published
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
