@@ -38,6 +38,7 @@
 
 ## Guides
 
+- [Holo vs reverse holo vs non-holo](https://rivertcg.com/guides/holo-vs-reverse-holo-pokemon-cards/): telling holo, reverse holo and non-holo Pokémon cards apart by where the foil is, full-art and textured cards, special reverse holo patterns like Poké Ball and Master Ball, and how each variant affects price
 - [Pokémon card conditions explained](https://rivertcg.com/guides/pokemon-card-condition-guide/): what Near Mint, Lightly Played, Moderately Played, Heavily Played and Damaged mean, how to check corners, edges, surface and creases, rough price differences between conditions, how raw conditions relate to graded numbers, and other scales like Cardmarket's
 - [1st Edition vs Shadowless vs Unlimited](https://rivertcg.com/guides/1st-edition-vs-shadowless-vs-unlimited/): telling vintage English Pokémon printings apart by the 1st Edition stamp, the shadow along the artwork and the HP text, which sets have each version (Shadowless is Base Set only), Japanese first prints, value order, and spotting fake stamps
 - [Pokémon card rarity symbols explained](https://rivertcg.com/guides/pokemon-card-rarity-symbols/): circle, diamond and star symbols from Common to Hyper Rare, black vs silver vs gold stars, secret rares (number above the set total), promos, older sets, Japanese rarity letters (RR, AR, SR, SAR, UR), and why rarity isn't the same as value
