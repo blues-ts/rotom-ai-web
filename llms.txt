@@ -38,6 +38,7 @@
 
 ## Guides
 
+- [How to verify a graded Pokémon card](https://rivertcg.com/guides/how-to-verify-graded-pokemon-card/): looking up cert numbers on PSA, CGC and Beckett, matching card, set, number and grade to the label and any cert photos, signs of fake or tampered slabs and swapped cards, and safe ways to buy graded cards
 - [How to spot resealed Pokémon packs](https://rivertcg.com/guides/how-to-spot-resealed-pokemon-packs/): checking booster pack crimps, back seams, glue, wrinkles and fit; blister and box shrink-wrap checks; searched and weighed packs that are sealed but already picked over; and where to buy sealed product safely
 - [What to do with bulk Pokémon cards](https://rivertcg.com/guides/what-to-do-with-bulk-pokemon-cards/): what counts as bulk, sorting it into commons/uncommons, reverse holos, holo rares and ex/V cards so nothing valuable is missed, and options: store buylists, online bulk lots, trade binders, building decks and donating
 - [Illustration Rare vs Special Illustration Rare](https://rivertcg.com/guides/illustration-rare-vs-special-illustration-rare/): what IRs (one gold star) and SIRs (two gold stars) are, how they differ from Ultra Rares and Hyper Rares, secret rare numbering, Japanese AR and SAR, and why SIRs are often a set's most valuable cards
