@@ -38,6 +38,7 @@
 
 ## Guides
 
+- [PSA vs CGC vs Beckett](https://rivertcg.com/guides/psa-vs-cgc-vs-beckett/): comparing the three big Pokémon card grading companies on scale, subgrades, top grades (PSA 10, CGC Pristine 10, BGS Black Label), resale value, and which to choose for selling, personal collections or bulk
 - [How to find a Pokémon card's set and number](https://rivertcg.com/guides/how-to-find-pokemon-card-set-and-number/): where the regulation mark, set code or set symbol, card number and rarity sit on modern and vintage cards, Base Set having no symbol, secret rare numbers above the set total, gallery and promo numbers, and looking up the exact card
 - [Holo vs reverse holo vs non-holo](https://rivertcg.com/guides/holo-vs-reverse-holo-pokemon-cards/): telling holo, reverse holo and non-holo Pokémon cards apart by where the foil is, full-art and textured cards, special reverse holo patterns like Poké Ball and Master Ball, and how each variant affects price
 - [Pokémon card conditions explained](https://rivertcg.com/guides/pokemon-card-condition-guide/): what Near Mint, Lightly Played, Moderately Played, Heavily Played and Damaged mean, how to check corners, edges, surface and creases, rough price differences between conditions, how raw conditions relate to graded numbers, and other scales like Cardmarket's
