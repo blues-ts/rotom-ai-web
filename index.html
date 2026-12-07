@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>River TCG — Pokémon Card Scanner &amp; Price Checker for iPhone</title>
-  <meta name="description" content="Scan any Pokémon card and see what it’s worth in seconds. Live market prices, graded values, centering checks, and collection tracking for iPhone." />
+  <meta name="description" content="Scan any Pokémon card and see what it’s worth in seconds. Live market prices, AI grading with subgrades, graded values, and collection tracking for iPhone." />
   <link rel="canonical" href="https://rivertcg.com/" />
   <link rel="alternate" hreflang="en" href="https://rivertcg.com/" />
   <link rel="alternate" hreflang="es" href="https://rivertcg.com/es/" />
@@ -22,14 +22,14 @@
   <meta property="og:site_name" content="River TCG" />
   <meta property="og:url" content="https://rivertcg.com/" />
   <meta property="og:title" content="River TCG — Know what every card is worth" />
-  <meta property="og:description" content="Scan any Pokémon card and see what it’s worth in seconds. Live market prices, graded values, centering checks, and collection tracking for iPhone." />
+  <meta property="og:description" content="Scan any Pokémon card and see what it’s worth in seconds. Live market prices, AI grading with subgrades, graded values, and collection tracking for iPhone." />
   <meta property="og:image" content="https://rivertcg.com/og.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="River TCG app showing a Pokémon card collection's value" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="River TCG — Know what every card is worth" />
-  <meta name="twitter:description" content="Scan any Pokémon card and see what it’s worth in seconds. Live market prices, graded values, centering checks, and collection tracking for iPhone." />
+  <meta name="twitter:description" content="Scan any Pokémon card and see what it’s worth in seconds. Live market prices, AI grading with subgrades, graded values, and collection tracking for iPhone." />
   <meta name="twitter:image" content="https://rivertcg.com/og.jpg" />
 
   <!-- Structured data. The FAQPage answers must match the visible FAQ below. -->
@@ -65,7 +65,7 @@
       "@id": "https://rivertcg.com/#app",
       "name": "River: TCG Card Value Scanner",
       "alternateName": "River TCG",
-      "description": "Scan any Pokémon card and see what it's worth. Live market prices, graded values, centering checks, and collection tracking for iPhone.",
+      "description": "Scan any Pokémon card and see what it's worth. Live market prices, AI grading with subgrades, graded values, and collection tracking for iPhone.",
       "operatingSystem": "iOS 16.4 or later",
       "applicationCategory": "ReferenceApplication",
       "url": "https://rivertcg.com/",
@@ -112,7 +112,15 @@
           "name": "Does scanning upload my photos?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Recognition runs on your iPhone. Camera frames and scan photos are not sent to River or any third party."
+            "text": "No. Recognition runs on your iPhone. Camera frames and scan photos are not sent to River or any third party. AI grading is different: when you start a grade, the photos you take for it are uploaded so River can produce the grade."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does AI grading work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Photograph your card in River and it estimates an overall grade out of 10, with subgrades for centering, corners, edges and surface, and flags the one that limits the grade. It's an estimate to help you decide whether to submit a card, not an official grade from PSA, CGC or any other grading company. AI grading is part of River TCG Pro."
           }
         },
         {
@@ -144,7 +152,7 @@
   ]
 }
   </script>
-  <link rel="stylesheet" href="site.css?v=20261202c" />
+  <link rel="stylesheet" href="site.css?v=20261207" />
   <script src="/waitlist.js?v=20261125" defer></script>
   <script src="/fade.js?v=20261130" defer></script>
 </head>
@@ -160,6 +168,7 @@
       <span class="social nav-social"><a href="https://www.tiktok.com/@rivertcgpkmn" rel="me noopener" aria-label="River on TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a><a href="https://www.instagram.com/riverpkmn/" rel="me noopener" aria-label="River on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><rect x="2.6" y="2.6" width="18.8" height="18.8" rx="5.6"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.7" cy="6.3" r="1.25" fill="currentColor" stroke="none"/></svg></a><a href="https://www.youtube.com/@Rivertcg" rel="me noopener" aria-label="River on YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></span>
     </div>
     <nav class="nav-links" aria-label="Main">
+      <a href="#grade">Grading</a>
       <a href="#features">Features</a>
       <a href="/guides/">Guides</a>
       <a href="#faq">FAQ</a>
@@ -181,7 +190,7 @@
     <div class="wrap hero-copy">
       <img class="hero-icon brand-icon" src="icons/river.png" width="96" height="96" alt="River app icon" />
       <h1>Know what every<br />card is worth.</h1>
-      <p class="lead">Scan your Pokémon cards, check raw and graded prices, and watch your collection grow — all in one calm, simple app.</p>
+      <p class="lead">Scan your Pokémon cards, check raw and graded prices, get an AI grade before you submit, and watch your collection grow.</p>
       <div class="cta-row">
         <a class="btn ios-only" href="https://apps.apple.com/us/app/river-tcg-card-scanner/id6785658804">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35-.07 2.29.74 3.08.79 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.53 4.09M12.03 7.25C11.88 5.02 13.69 3.18 15.77 3c.29 2.58-2.34 4.5-3.74 4.25"/></svg>
@@ -192,7 +201,40 @@
       <p class="fine">Available for iPhone · Android coming soon</p>
     </div>
     <div class="hero-device">
-      <div class="phone"><img src="screens/v5/collection-660.webp" srcset="screens/v5/collection-660.webp 660w, screens/v5/collection.webp 990w" sizes="(max-width: 640px) 78vw, 340px" width="660" height="1434" alt="River showing a collection worth $12,996.80 with a rising value chart and most valuable cards" fetchpriority="high" /></div>
+      <div class="phone"><img src="screens/v6/collection-660.webp" srcset="screens/v6/collection-660.webp 660w, screens/v6/collection.webp 990w" sizes="(max-width: 640px) 78vw, 340px" width="660" height="1434" alt="River showing a collection worth $14,095.79 with a value chart, its most valuable cards, and saved collections" fetchpriority="high" /></div>
+    </div>
+  </section>
+
+  <!-- AI grading -->
+  <section class="section grade" id="grade">
+    <div class="wrap grade-inner">
+      <div class="grade-text">
+        <p class="kicker">AI grading <span class="pro">PRO</span></p>
+        <h2>Know the grade before you submit.</h2>
+        <p class="grade-lead">Photograph a card and River estimates its grade, with subgrades for centering, corners, edges and surface.</p>
+        <ul class="grade-points">
+          <li><strong>Four subgrades.</strong> Each one scored out of 10, so you can see exactly where the card stands.</li>
+          <li><strong>See what holds it back.</strong> River flags the subgrade that limits the overall grade.</li>
+          <li><strong>Grade and value together.</strong> The market value sits right under the grade, so you can tell whether submitting is worth it.</li>
+        </ul>
+        <p class="grade-fine">AI grades are estimates, not an official grade from PSA, CGC or any grading company.</p>
+      </div>
+      <div class="grade-device">
+        <div class="phone"><img src="screens/v6/grade-660.webp" srcset="screens/v6/grade-660.webp 660w, screens/v6/grade.webp 990w" sizes="(max-width: 640px) 78vw, 320px" width="660" height="1434" alt="River's AI grade for Mew ex from Paldean Fates: 9.3, Mint, with confidence A" loading="lazy" /></div>
+        <div class="grade-panel" aria-hidden="true">
+          <div class="gp-head">
+            <div><strong>Mew ex <span>#232/091</span></strong><em>Paldean Fates</em>
+              <div class="gp-tags"><b class="mint">MINT</b><b>Confidence <span>A</span></b></div></div>
+            <div class="gp-score">9.3</div>
+          </div>
+          <div class="gp-subs">
+            <div class="sub"><span class="sub-name">Centering</span><span class="sub-bar"><i style="--v:95%"></i></span><span class="sub-val">9.5</span></div>
+            <div class="sub"><span class="sub-name">Corners<small>Limits grade</small></span><span class="sub-bar"><i style="--v:90%"></i></span><span class="sub-val">9.0</span></div>
+            <div class="sub"><span class="sub-name">Edges</span><span class="sub-bar"><i style="--v:95%"></i></span><span class="sub-val">9.5</span></div>
+            <div class="sub"><span class="sub-name">Surface</span><span class="sub-bar"><i style="--v:95%"></i></span><span class="sub-val">9.5</span></div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -258,7 +300,7 @@
       <div class="row row-flip">
         <div class="row-text">
           <p class="kicker">Centering check</p>
-          <h2>Know before you grade.</h2>
+          <h2>Check centering in seconds.</h2>
           <p>Snap a card and River measures its borders, so you can see how centering alone would grade before you send it in.</p>
         </div>
         <div class="row-device"><div class="phone"><img src="screens/v5/centering-660.webp" srcset="screens/v5/centering-660.webp 660w, screens/v5/centering.webp 990w" sizes="(max-width: 640px) 78vw, 340px" width="660" height="1434" alt="Centering results for a Magikarp card estimating a PSA 10" loading="lazy" /></div></div>
@@ -316,7 +358,8 @@
       <div class="faq-list">
         <details><summary>What is River TCG?</summary><p>River is an iPhone app for Pokémon card collectors. Scan a card or a full binder page, see current raw and graded values, track your collections as the market moves, and ask River AI before you buy, sell, or grade.</p></details>
         <details><summary>Which cards does River support?</summary><p>More than 50,000 English and Japanese Pokémon cards, plus popular sealed products.</p></details>
-        <details><summary>Does scanning upload my photos?</summary><p>No. Recognition runs on your iPhone. Camera frames and scan photos are not sent to River or any third party.</p></details>
+        <details><summary>Does scanning upload my photos?</summary><p>No. Recognition runs on your iPhone. Camera frames and scan photos are not sent to River or any third party. AI grading is different: when you start a grade, the photos you take for it are uploaded so River can produce the grade.</p></details>
+        <details><summary>How does AI grading work?</summary><p>Photograph your card in River and it estimates an overall grade out of 10, with subgrades for centering, corners, edges and surface, and flags the one that limits the grade. It's an estimate to help you decide whether to submit a card, not an official grade from PSA, CGC or any other grading company. AI grading is part of River TCG Pro.</p></details>
         <details><summary>What is River Lens?</summary><p>River Lens shows card prices while you watch streams or shop in other apps. Start a screen broadcast from River, and prices for cards on your screen appear in the Dynamic Island and on your Lock Screen. Recognition happens on your iPhone, and only card IDs are sent to look up prices. River Lens currently matches English cards.</p></details>
         <details><summary>Which grading companies are included?</summary><p>PSA, BGS, CGC, SGC, ACE, TAG, AGS, and ARS, with prices for each grade.</p></details>
         <details><summary>Where does the pricing come from?</summary><p>River uses aggregated marketplace pricing, recent comparable sales, and listings. Each card links out to TCGplayer and eBay sold listings so you can check the comps yourself.</p></details>
