@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>River TCG — Escáner de cartas Pokémon y precios para iPhone</title>
-  <meta name="description" content="Escanea cualquier carta Pokémon y descubre cuánto vale en segundos. Precios de mercado, valores gradeados, revisión de centrado y seguimiento de tu colección en iPhone." />
+  <meta name="description" content="Escanea cualquier carta Pokémon y descubre cuánto vale en segundos. Precios de mercado, gradeo con IA y subgrados, valores gradeados y seguimiento de tu colección en iPhone." />
   <link rel="canonical" href="https://rivertcg.com/es/" />
   <link rel="alternate" hreflang="en" href="https://rivertcg.com/" />
   <link rel="alternate" hreflang="es" href="https://rivertcg.com/es/" />
@@ -20,7 +20,7 @@
   <meta property="og:locale" content="es_ES" />
   <meta property="og:url" content="https://rivertcg.com/es/" />
   <meta property="og:title" content="River TCG — Descubre cuánto vale cada carta" />
-  <meta property="og:description" content="Escanea cualquier carta Pokémon y descubre cuánto vale en segundos. Precios de mercado, valores gradeados, revisión de centrado y seguimiento de tu colección en iPhone." />
+  <meta property="og:description" content="Escanea cualquier carta Pokémon y descubre cuánto vale en segundos. Precios de mercado, gradeo con IA y subgrados, valores gradeados y seguimiento de tu colección en iPhone." />
   <meta property="og:image" content="https://rivertcg.com/og.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -62,7 +62,12 @@
         {
           "@type": "Question",
           "name": "¿Escanear sube mis fotos?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. El reconocimiento se hace en tu iPhone. Las imágenes de la cámara y las fotos de escaneo no se envían a River ni a terceros." }
+          "acceptedAnswer": { "@type": "Answer", "text": "No. El reconocimiento se hace en tu iPhone. Las imágenes de la cámara y las fotos de escaneo no se envían a River ni a terceros. El gradeo con IA es distinto: cuando inicias un gradeo, las fotos que tomas para él se suben para que River pueda calcular el grado." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo funciona el gradeo con IA?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Fotografía tu carta en River y estimará un grado general sobre 10, con subgrados de centrado, esquinas, bordes y superficie, y te indicará cuál limita el grado. Es una estimación para ayudarte a decidir si enviar una carta, no un grado oficial de PSA, CGC ni de ninguna otra empresa de gradeo. El gradeo con IA forma parte de River TCG Pro." }
         },
         {
           "@type": "Question",
@@ -84,7 +89,7 @@
   ]
 }
   </script>
-  <link rel="stylesheet" href="/site.css?v=20261202c" />
+  <link rel="stylesheet" href="/site.css?v=20261207" />
   <script src="/waitlist.js?v=20261125" defer></script>
   <script src="/fade.js?v=20261130" defer></script>
 </head>
@@ -100,6 +105,7 @@
       <span class="social nav-social"><a href="https://www.tiktok.com/@rivertcgpkmn" rel="me noopener" aria-label="River en TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a><a href="https://www.instagram.com/riverpkmn/" rel="me noopener" aria-label="River en Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><rect x="2.6" y="2.6" width="18.8" height="18.8" rx="5.6"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.7" cy="6.3" r="1.25" fill="currentColor" stroke="none"/></svg></a><a href="https://www.youtube.com/@Rivertcg" rel="me noopener" aria-label="River en YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></span>
     </div>
     <nav class="nav-links" aria-label="Principal">
+      <a href="#grade">Gradeo</a>
       <a href="#features">Funciones</a>
       <a href="/es/guides/">Guías</a>
       <a href="#faq">Preguntas</a>
@@ -120,7 +126,7 @@
     <div class="wrap hero-copy">
       <img class="hero-icon brand-icon" src="/icons/river.png" width="96" height="96" alt="Ícono de la app River" />
       <h1>Descubre cuánto<br />vale cada carta.</h1>
-      <p class="lead">Escanea tus cartas Pokémon, revisa precios sin gradear y gradeados, y mira crecer tu colección, todo en una app tranquila y sencilla.</p>
+      <p class="lead">Escanea tus cartas Pokémon, revisa precios sin gradear y gradeados, obtén un grado con IA antes de enviarlas y mira crecer tu colección.</p>
       <div class="cta-row">
         <a class="btn ios-only" href="https://apps.apple.com/app/id6785658804">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35-.07 2.29.74 3.08.79 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.53 4.09M12.03 7.25C11.88 5.02 13.69 3.18 15.77 3c.29 2.58-2.34 4.5-3.74 4.25"/></svg>
@@ -131,7 +137,40 @@
       <p class="fine">Disponible para iPhone · Android muy pronto</p>
     </div>
     <div class="hero-device">
-      <div class="phone"><img src="/screens/v5/collection-660.webp" srcset="/screens/v5/collection-660.webp 660w, /screens/v5/collection.webp 990w" sizes="(max-width: 640px) 78vw, 340px" width="660" height="1434" alt="River mostrando una colección con valor de $12,996.80, un gráfico de valor en alza y las cartas más valiosas" fetchpriority="high" /></div>
+      <div class="phone"><img src="/screens/v6/collection-660.webp" srcset="/screens/v6/collection-660.webp 660w, /screens/v6/collection.webp 990w" sizes="(max-width: 640px) 78vw, 340px" width="660" height="1434" alt="River mostrando una colección con valor de $14,095.79, un gráfico de valor, sus cartas más valiosas y colecciones guardadas" fetchpriority="high" /></div>
+    </div>
+  </section>
+
+  <!-- AI grading -->
+  <section class="section grade" id="grade">
+    <div class="wrap grade-inner">
+      <div class="grade-text">
+        <p class="kicker">Gradeo con IA <span class="pro">PRO</span></p>
+        <h2>Conoce el grado antes de enviarla.</h2>
+        <p class="grade-lead">Fotografía una carta y River estima su grado, con subgrados de centrado, esquinas, bordes y superficie.</p>
+        <ul class="grade-points">
+          <li><strong>Cuatro subgrados.</strong> Cada uno se califica sobre 10, para que veas exactamente dónde está la carta.</li>
+          <li><strong>Mira qué la frena.</strong> River marca el subgrado que limita el grado general.</li>
+          <li><strong>Grado y valor juntos.</strong> El valor de mercado aparece justo debajo del grado, para que sepas si vale la pena enviarla.</li>
+        </ul>
+        <p class="grade-fine">Los grados con IA son estimaciones, no un grado oficial de PSA, CGC ni de ninguna empresa de gradeo.</p>
+      </div>
+      <div class="grade-device">
+        <div class="phone"><img src="/screens/v6/grade-660.webp" srcset="/screens/v6/grade-660.webp 660w, /screens/v6/grade.webp 990w" sizes="(max-width: 640px) 78vw, 320px" width="660" height="1434" alt="Grado con IA de River para Mew ex de Paldean Fates: 9.3, Mint, con confianza A" loading="lazy" /></div>
+        <div class="grade-panel" aria-hidden="true">
+          <div class="gp-head">
+            <div><strong>Mew ex <span>#232/091</span></strong><em>Paldean Fates</em>
+              <div class="gp-tags"><b class="mint">MINT</b><b>Confianza <span>A</span></b></div></div>
+            <div class="gp-score">9.3</div>
+          </div>
+          <div class="gp-subs">
+            <div class="sub"><span class="sub-name">Centrado</span><span class="sub-bar"><i style="--v:95%"></i></span><span class="sub-val">9.5</span></div>
+            <div class="sub"><span class="sub-name">Esquinas<small>Limita el grado</small></span><span class="sub-bar"><i style="--v:90%"></i></span><span class="sub-val">9.0</span></div>
+            <div class="sub"><span class="sub-name">Bordes</span><span class="sub-bar"><i style="--v:95%"></i></span><span class="sub-val">9.5</span></div>
+            <div class="sub"><span class="sub-name">Superficie</span><span class="sub-bar"><i style="--v:95%"></i></span><span class="sub-val">9.5</span></div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -194,7 +233,7 @@
       <div class="row row-flip">
         <div class="row-text">
           <p class="kicker">Revisión de centrado</p>
-          <h2>Sabe antes de gradear.</h2>
+          <h2>Revisa el centrado en segundos.</h2>
           <p>Toma una foto de la carta y River mide sus bordes, para que veas qué grado podría alcanzar solo por el centrado antes de enviarla.</p>
         </div>
         <div class="row-device"><div class="phone"><img src="/screens/v5/centering-660.webp" srcset="/screens/v5/centering-660.webp 660w, /screens/v5/centering.webp 990w" sizes="(max-width: 640px) 78vw, 340px" width="660" height="1434" alt="Resultados de centrado de una carta de Magikarp que estiman un PSA 10" loading="lazy" /></div></div>
@@ -250,7 +289,8 @@
       <div class="faq-list">
         <details><summary>¿Qué es River TCG?</summary><p>River es una app para iPhone para coleccionistas de cartas Pokémon. Escanea una carta o una página completa de carpeta, consulta valores actuales sin gradear y gradeados, sigue tus colecciones mientras se mueve el mercado y pregúntale a River AI antes de comprar, vender o gradear.</p></details>
         <details><summary>¿Qué cartas reconoce River?</summary><p>Más de 50,000 cartas Pokémon en inglés y japonés, además de productos sellados populares.</p></details>
-        <details><summary>¿Escanear sube mis fotos?</summary><p>No. El reconocimiento se hace en tu iPhone. Las imágenes de la cámara y las fotos de escaneo no se envían a River ni a terceros.</p></details>
+        <details><summary>¿Escanear sube mis fotos?</summary><p>No. El reconocimiento se hace en tu iPhone. Las imágenes de la cámara y las fotos de escaneo no se envían a River ni a terceros. El gradeo con IA es distinto: cuando inicias un gradeo, las fotos que tomas para él se suben para que River pueda calcular el grado.</p></details>
+        <details><summary>¿Cómo funciona el gradeo con IA?</summary><p>Fotografía tu carta en River y estimará un grado general sobre 10, con subgrados de centrado, esquinas, bordes y superficie, y te indicará cuál limita el grado. Es una estimación para ayudarte a decidir si enviar una carta, no un grado oficial de PSA, CGC ni de ninguna otra empresa de gradeo. El gradeo con IA forma parte de River TCG Pro.</p></details>
         <details><summary>¿Qué es River Lens?</summary><p>River Lens muestra precios de cartas mientras ves transmisiones o compras en otras apps. Inicia una transmisión de pantalla desde River y los precios de las cartas en tu pantalla aparecen en la Dynamic Island y en tu pantalla de bloqueo. El reconocimiento se hace en tu iPhone y solo se envían los IDs de las cartas para buscar precios. Por ahora River Lens reconoce cartas en inglés.</p></details>
         <details><summary>¿Qué empresas de gradeo se incluyen?</summary><p>PSA, BGS, CGC, SGC, ACE, TAG, AGS y ARS, con precios para cada grado.</p></details>
         <details><summary>¿De dónde salen los precios?</summary><p>River usa precios agregados de marketplaces, ventas comparables recientes y publicaciones. Cada carta enlaza a TCGplayer y a ventas completadas de eBay para que puedas revisar los comparables tú mismo.</p></details>
