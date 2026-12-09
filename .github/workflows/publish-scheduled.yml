@@ -2,7 +2,9 @@ name: Publish scheduled guides
 
 on:
   schedule:
-    - cron: "0 13 * * *" # 13:00 UTC = 8am New York (9am in summer)
+    # Hourly, because GitHub often starts scheduled runs hours late. The script only
+    # publishes a day's guide from 8am New York time, so extra runs do nothing.
+    - cron: "23 * * * *"
   workflow_dispatch:
 
 permissions:

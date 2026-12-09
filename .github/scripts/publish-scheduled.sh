@@ -4,7 +4,16 @@
 # Stops at the first commit that isn't due yet (or has no Publish-Date), so order is kept.
 set -euo pipefail
 
-today="${TODAY:-$(TZ=America/New_York date +%F)}"
+# Runs hourly; a day's guide goes out on the first run at or after PUBLISH_HOUR (New York time).
+if [ -z "${TODAY:-}" ]; then
+  if [ "$(TZ=America/New_York date +%-H)" -ge "${PUBLISH_HOUR:-8}" ]; then
+    today=$(TZ=America/New_York date +%F)
+  else
+    today=$(TZ=America/New_York date -d yesterday +%F)
+  fi
+else
+  today="$TODAY"
+fi
 git fetch origin main scheduled 2>/dev/null || { echo "No scheduled branch, nothing to do."; exit 0; }
 git checkout -q main
 git reset -q --hard origin/main
