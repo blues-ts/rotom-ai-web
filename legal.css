@@ -34,3 +34,19 @@ body{background:#13161c}.legal-nav{inset:16px max(20px,calc((100vw - 1180px)/2))
 /* River brand palette, shared with the landing page. */
 :root{--ink:#eaf6ff;--muted:#b9d7f1;--line:#26486f;--blue:#8fc6f2;--deep:#8fc6f2;--mist:#0b2343}
 body{background:#071d3d}.legal-nav{background:#0b2343e8;border-color:#8fc6f22b}.legal-nav-links,.legal-document p,.legal-document li,.legal-hero .updated,.legal-footer-copy,.legal-footer-links{color:#b9d7f1}.legal-download{background:linear-gradient(145deg,#246fc1,#1d52a2);color:#fff}.legal-kicker,.legal-document a{color:#8fc6f2}.legal-document{background:#0b2b50;border-color:#8fc6f22b}.legal-document strong{color:#eaf6ff}.legal-footer{background:#0b2343}.legal-document a{text-decoration-color:#8fc6f280}
+/* Light by default; the navy look above is the dark theme ([data-theme="dark"] on <html>). */
+html:not([data-theme="dark"]){color-scheme:light;--ink:#0b2343;--muted:#57697d;--line:#dce3eb;--blue:#1d6fc4;--deep:#1a5fb0;--mist:#f6f8fb}
+html:not([data-theme="dark"]) body{background:#f6f8fb;color:var(--ink)}
+html:not([data-theme="dark"]) .legal-nav{background:#ffffffe8;border-color:#dce3eb}
+html:not([data-theme="dark"]) :is(.legal-nav-links,.legal-document p,.legal-document li,.legal-hero .updated,.legal-footer-copy,.legal-footer-links){color:#57697d}
+html:not([data-theme="dark"]) .legal-download{background:#0b2343;color:#fff}
+html:not([data-theme="dark"]) :is(.legal-kicker,.legal-document a){color:#1a5fb0}
+html:not([data-theme="dark"]) .legal-document a{text-decoration-color:#1a5fb066}
+html:not([data-theme="dark"]) .legal-document{background:#fff;border-color:#dce3eb}
+html:not([data-theme="dark"]) .legal-document strong{color:#0b2343}
+html:not([data-theme="dark"]) .legal-footer{background:#eef2f6}
+.legal-nav-links .theme-toggle{display:grid;place-items:center;width:40px;height:40px;padding:0;border:1px solid var(--line);border-radius:999px;background:transparent;color:inherit;cursor:pointer}
+.legal-nav-links .theme-toggle:hover{color:var(--deep)}
+.theme-toggle svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.theme-toggle .sun,[data-theme="dark"] .theme-toggle .moon{display:none}
+[data-theme="dark"] .theme-toggle .sun{display:block}

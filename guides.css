@@ -94,3 +94,6 @@ td strong { color: var(--text); }
   .answer { padding: 22px 20px; }
   .cta { padding: 32px 20px; }
 }
+
+/* Diagrams are drawn for a dark background; in light mode they sit on a graphite panel. */
+:root:not([data-theme="dark"]) figure > svg { background: #1A1B1E; border-radius: 22px; padding: 18px; box-sizing: border-box; }

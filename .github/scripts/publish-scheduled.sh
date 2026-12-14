@@ -32,12 +32,15 @@ done
 
 if [ "$published" -eq 0 ]; then echo "Nothing due today ($today)."; exit 0; fi
 
+# Queued pages may predate the light/dark toggle.
+python3 .github/scripts/add-theme-toggle.py
+
 # Queued pages were copied from an older page, so match the current CSS cache-busting versions.
 for css in site.css guides.css; do
   v=$(grep -o "/$css?v=[0-9a-z]*" index.html guides/index.html | head -1 | sed 's/.*?v=//')
   [ -n "$v" ] && find . -name '*.html' -not -path './.git/*' -exec sed -i.bak "s#/$css?v=[0-9a-z]*#/$css?v=$v#g" {} + && find . -name '*.html.bak' -delete
 done
-if ! git diff --quiet; then git commit -qam "Sync CSS versions on newly published pages"; fi
+if ! git diff --quiet; then git commit -qam "Sync CSS versions and theme toggle on newly published pages"; fi
 
 git push -q origin main
 echo "published=$published" >> "${GITHUB_OUTPUT:-/dev/null}"
